@@ -10,15 +10,16 @@
 2. 模型二(resnet18)：https://www.kaggle.com/tonysun94/pytorch-1-0-1-on-mnist-acc-99-8/comments
 3. 开发过程参考三：https://bbs.dian.org.cn/topic/618/%E4%BD%BF%E7%94%A8pytorch%E9%80%90%E6%AD%A5%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BBproject
 
-# 数据准备 doing
+# 数据准备
 先准备一个小的数据集，把resnet18走通。与此同时，请数据小伙伴准备训练和测试用数据集，数据集的规模参考mnist。
-## 数据预处理
-生成图片路径对应标签的数据文件train_set.txt、test_set.txt、label2index.json; 后续数据会有调整，这一步后面会经常用到。
-`/data/share/libing.chen/data/scoreData/data/blackTick/1516625680_73790000_870.jpg 2`
-`/data/share/libing.chen/data/scoreData/data/redTick/1516603178_56190000_870.jpg 0`
-`/data/share/libing.chen/data/scoreData/data/redTick/1516603167_46530000_417.jpg 0`
+## 数据预处理classifierDataPreprocess.py
+生成图片路径对应标签的数据文件train_set.txt、test_set.txt、label2index.json; 每行表示一个样本，每个样本由路径和标签组成，两者通过空格隔开。后续数据会有调整，这一步后面会经常用到。train_set.txt片段如下：
+    `/data/share/libing.chen/data/scoreData/data/blackTick/1516625680_73790000_870.jpg 2`
+    `/data/share/libing.chen/data/scoreData/data/redTick/1516603178_56190000_870.jpg 0`
+    `/data/share/libing.chen/data/scoreData/data/redTick/1516603167_46530000_417.jpg 0`
 ## TickDataloader类
-
+重载Dataset类的_len_和_getitem_内置函数，其中_len_用于输出数据的个数，_getitem_用于通过索引值输出对应索引位置的数据。
+该类完成后，简单测试一下加载的数据是否正常。正常情况下，dataLoader.next()应该返回图像tensor和标签tensor。
 
 # 算法跑通&baseline
 
