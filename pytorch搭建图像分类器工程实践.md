@@ -12,6 +12,13 @@
 
 # 数据准备 doing
 先准备一个小的数据集，把resnet18走通。与此同时，请数据小伙伴准备训练和测试用数据集，数据集的规模参考mnist。
+## 数据预处理
+生成图片路径对应标签的数据文件train_set.txt、test_set.txt、label2index.json; 后续数据会有调整，这一步后面会经常用到。
+`/data/share/libing.chen/data/scoreData/data/blackTick/1516625680_73790000_870.jpg 2`
+`/data/share/libing.chen/data/scoreData/data/redTick/1516603178_56190000_870.jpg 0`
+`/data/share/libing.chen/data/scoreData/data/redTick/1516603167_46530000_417.jpg 0`
+## TickDataloader类
+
 
 # 算法跑通&baseline
 
