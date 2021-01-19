@@ -6,9 +6,13 @@
 
 # 模型探索
 本任务和mnist分类极其相似，在kaggle mnist竞赛，许多选手都实现了99.5%以上的精度。因此，决定从优秀的mnist算法中，选择适合本任务的算法。
-###
-参考一：https://towardsdatascience.com/going-beyond-99-mnist-handwritten-digits-recognition-cfff96337392
-###
-参考二：https://www.kaggle.com/tonysun94/pytorch-1-0-1-on-mnist-acc-99-8/comments
-###
-参考三：https://bbs.dian.org.cn/topic/618/%E4%BD%BF%E7%94%A8pytorch%E9%80%90%E6%AD%A5%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BBproject
+1. 模型一：https://towardsdatascience.com/going-beyond-99-mnist-handwritten-digits-recognition-cfff96337392
+2. 模型二(resnet18)：https://www.kaggle.com/tonysun94/pytorch-1-0-1-on-mnist-acc-99-8/comments
+3. 开发过程参考三：https://bbs.dian.org.cn/topic/618/%E4%BD%BF%E7%94%A8pytorch%E9%80%90%E6%AD%A5%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BBproject
+
+# 数据准备 doing
+先准备一个小的数据集，把resnet18走通。与此同时，请数据小伙伴准备训练和测试用数据集，数据集的规模参考mnist。
+
+# 算法跑通&baseline
+
+# 模型部属
