@@ -1,3 +1,4 @@
+# 基本环境：
 Anaconda创建环境：
 conda create -n py36 python=3.6 
 
@@ -23,7 +24,7 @@ pip使用清华镜像：
 pip install torch==1.6.0 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 
-#复制现有环境
+# 复制现有环境
 conda导出已有环境：
 conda env export > environment.yaml
 
