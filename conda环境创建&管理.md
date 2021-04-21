@@ -15,8 +15,10 @@ conda info --envs
 
 使用conda安装包：
 conda install torch==1.6.0
+
 使用pip安装包：
 pip install torch==1.6.0
+
 pip使用清华镜像：
 pip install torch==1.6.0 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
