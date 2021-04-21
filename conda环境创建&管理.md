@@ -22,3 +22,16 @@ pip install torch==1.6.0
 pip使用清华镜像：
 pip install torch==1.6.0 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
+
+#复制现有环境
+conda导出已有环境：
+conda env export > environment.yaml
+
+conda导入：
+conda env create -f environment.yaml
+
+pip导出：
+pip freeze > requirements.txt
+
+pip导入：
+pip install -r requirements.txt
