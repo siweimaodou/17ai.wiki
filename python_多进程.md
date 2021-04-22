@@ -6,7 +6,7 @@ from multiprocessing import Pool
 def my_print(x):
 
     print(x)
- 
+
 if __name__ == "__main__":
 
     x = [1, 2, 3, 4, 5]
