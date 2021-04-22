@@ -1,7 +1,6 @@
 # 多进程处理list
 
-`
-from multiprocessing import Pool 
+`from multiprocessing import Pool 
 
 def my_print(x):
 
@@ -17,6 +16,4 @@ if __name__ == "__main__":
 
     pool.close()
 
-    pool.join()
-
-`
+    pool.join()`
