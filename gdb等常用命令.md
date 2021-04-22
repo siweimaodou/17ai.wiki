@@ -18,6 +18,7 @@ import pdb;pdb.set_trace()
 
 ### 查看
 查看几行：l
+
 查看变量a:a
 
 
